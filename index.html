@@ -15,10 +15,7 @@
   header { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; gap:10px; flex-wrap:wrap; }
   h1 { font-size:1.5rem; font-weight:650; display:flex; align-items:center; gap:8px; }
   .header-btns { display:flex; gap:8px; flex-wrap:wrap; }
-  .btn {
-    border:none; border-radius:40px; padding:10px 18px; font-size:.92rem;
-    font-weight:500; cursor:pointer; transition:all .15s;
-  }
+  .btn { border:none; border-radius:40px; padding:10px 18px; font-size:.92rem; font-weight:500; cursor:pointer; transition:all .15s; }
   .btn-primary { background:#2e5a5e; color:#fff; box-shadow:0 6px 14px rgba(46,90,94,.3); }
   .btn-primary:active { transform:scale(.97); }
   .btn-secondary { background:#fff; color:#2e5a5e; border:1px solid #cbdde0; }
@@ -42,22 +39,12 @@
   .card-top { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
   .card h3 { font-size:1.08rem; font-weight:600; word-break:break-word; }
   .card-meta { margin-top:6px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-  .cat-tag {
-    display:inline-block; font-size:.75rem; background:#d7e6e8; color:#1e3b4b;
-    padding:2px 10px; border-radius:30px;
-  }
-  .sop-link {
-    display:inline-block; font-size:.78rem; color:#2e5a5e; text-decoration:none;
-    background:#e2f0f2; padding:2px 10px; border-radius:30px;
-    word-break:break-all; max-width:100%;
-  }
+  .cat-tag { display:inline-block; font-size:.75rem; background:#d7e6e8; color:#1e3b4b; padding:2px 10px; border-radius:30px; }
+  .sop-link { display:inline-block; font-size:.78rem; color:#2e5a5e; text-decoration:none; background:#e2f0f2; padding:2px 10px; border-radius:30px; word-break:break-all; max-width:100%; }
   .sop-link:hover { background:#cde4e7; }
 
   .actions { display:flex; gap:6px; flex-shrink:0; }
-  .icon-btn {
-    background:transparent; border:none; cursor:pointer; font-size:1.05rem;
-    color:#8aa0ac; padding:4px 6px; border-radius:8px;
-  }
+  .icon-btn { background:transparent; border:none; cursor:pointer; font-size:1.05rem; color:#8aa0ac; padding:4px 6px; border-radius:8px; }
   .icon-btn:hover { background:rgba(0,0,0,.05); color:#1e3b4b; }
   .icon-btn.del:hover { color:#c05e5e; }
 
@@ -70,27 +57,13 @@
     border-radius:8px; padding:8px 12px; font-size:.88rem; color:#3a5562;
     line-height:1.55; word-break:break-word; white-space:pre-wrap;
   }
-  .step-item .step-img {
-    display:block; max-width:100%; max-height:260px; margin-top:8px;
-    border-radius:10px; border:1px solid #e0eaee;
-  }
+  .step-item .step-img { display:block; max-width:100%; max-height:260px; margin-top:8px; border-radius:10px; border:1px solid #e0eaee; }
 
-  .empty {
-    text-align:center; padding:48px 20px; color:#8aa0ac; font-style:italic;
-    background:rgba(255,255,255,.4); border-radius:20px;
-  }
+  .empty { text-align:center; padding:48px 20px; color:#8aa0ac; font-style:italic; background:rgba(255,255,255,.4); border-radius:20px; }
 
-  .modal-bg {
-    position:fixed; inset:0; background:rgba(20,35,45,.45);
-    display:flex; align-items:center; justify-content:center; padding:16px;
-    z-index:100; opacity:0; pointer-events:none; transition:opacity .18s;
-  }
+  .modal-bg { position:fixed; inset:0; background:rgba(20,35,45,.45); display:flex; align-items:center; justify-content:center; padding:16px; z-index:100; opacity:0; pointer-events:none; transition:opacity .18s; }
   .modal-bg.show { opacity:1; pointer-events:auto; }
-  .modal {
-    background:#fff; border-radius:22px; padding:22px; width:100%;
-    max-width:560px; max-height:90vh; overflow-y:auto;
-    box-shadow:0 30px 60px rgba(0,0,0,.25);
-  }
+  .modal { background:#fff; border-radius:22px; padding:22px; width:100%; max-width:560px; max-height:90vh; overflow-y:auto; box-shadow:0 30px 60px rgba(0,0,0,.25); }
   .modal h2 { font-size:1.25rem; margin-bottom:14px; }
   .field { margin-bottom:14px; }
   .field label { display:block; font-size:.85rem; color:#5a7080; margin-bottom:6px; font-weight:500; }
@@ -100,81 +73,64 @@
   }
   .field input:focus, .field select:focus { border-color:#7fb3b8; box-shadow:0 0 0 3px #b5d1d350; }
 
-  .step-edit-row {
-    border:1px solid #e2ecf0; border-radius:14px; padding:12px;
-    margin-bottom:12px; background:#f9fcfd;
-  }
+  .step-edit-row { border:1px solid #e2ecf0; border-radius:14px; padding:12px; margin-bottom:12px; background:#f9fcfd; }
   .step-edit-top { display:flex; gap:8px; align-items:center; margin-bottom:8px; }
-  .step-edit-top input[type="text"] {
-    flex:1; padding:8px 12px; border-radius:10px; border:1px solid #d5e0e6;
-    background:#fff; font-size:.92rem;
-  }
-  .step-edit-top .rm {
-    background:transparent; border:none; font-size:1.2rem; color:#b0c4cc;
-    cursor:pointer; padding:4px 8px; border-radius:8px; flex-shrink:0;
-  }
+  .step-edit-top input[type="text"] { flex:1; padding:8px 12px; border-radius:10px; border:1px solid #d5e0e6; background:#fff; font-size:.92rem; }
+  .step-edit-top .rm { background:transparent; border:none; font-size:1.2rem; color:#b0c4cc; cursor:pointer; padding:4px 8px; border-radius:8px; flex-shrink:0; }
   .step-edit-top .rm:hover { color:#c05e5e; background:rgba(192,94,94,.08); }
 
-  .step-edit-row textarea {
-    width:100%; padding:8px 12px; border-radius:10px; border:1px solid #d5e0e6;
-    background:#fff; font-size:.88rem; outline:none; margin-top:6px;
-    font-family:inherit; min-height:70px; resize:vertical; line-height:1.5;
-  }
+  .step-edit-row textarea { width:100%; padding:8px 12px; border-radius:10px; border:1px solid #d5e0e6; background:#fff; font-size:.88rem; outline:none; margin-top:6px; font-family:inherit; min-height:70px; resize:vertical; line-height:1.5; }
   .step-edit-row textarea:focus { border-color:#7fb3b8; box-shadow:0 0 0 2px #b5d1d340; }
 
   .img-upload-row { display:flex; align-items:center; gap:8px; margin-top:8px; flex-wrap:wrap; }
-  .img-upload-btn {
-    display:inline-block; background:#eef5f6; border:1px dashed #b5cdd2;
-    color:#2e5a5e; border-radius:10px; padding:6px 12px; font-size:.83rem; cursor:pointer;
-  }
+  .img-upload-btn { display:inline-block; background:#eef5f6; border:1px dashed #b5cdd2; color:#2e5a5e; border-radius:10px; padding:6px 12px; font-size:.83rem; cursor:pointer; }
   .img-preview { max-height:70px; border-radius:8px; border:1px solid #d5e0e6; }
-  .remove-img-btn {
-    background:transparent; border:none; color:#c05e5e; font-size:.82rem;
-    cursor:pointer; padding:4px 6px;
-  }
+  .remove-img-btn { background:transparent; border:none; color:#c05e5e; font-size:.82rem; cursor:pointer; padding:4px 6px; }
 
-  .add-step {
-    background:#eef5f6; border:1px dashed #b5cdd2; color:#2e5a5e;
-    border-radius:10px; padding:9px 14px; font-size:.88rem; cursor:pointer; width:100%;
-  }
+  .add-step { background:#eef5f6; border:1px dashed #b5cdd2; color:#2e5a5e; border-radius:10px; padding:9px 14px; font-size:.88rem; cursor:pointer; width:100%; }
 
   .modal-actions { display:flex; gap:10px; justify-content:flex-end; margin-top:16px; }
-  .btn-cancel {
-    background:#f0f4f6; border:none; color:#4a6470; border-radius:40px;
-    padding:10px 22px; font-size:.95rem; cursor:pointer;
-  }
-  .btn-save {
-    background:#2e5a5e; border:none; color:#fff; border-radius:40px;
-    padding:10px 26px; font-size:.95rem; font-weight:500; cursor:pointer;
-  }
+  .btn-cancel { background:#f0f4f6; border:none; color:#4a6470; border-radius:40px; padding:10px 22px; font-size:.95rem; cursor:pointer; }
+  .btn-save { background:#2e5a5e; border:none; color:#fff; border-radius:40px; padding:10px 26px; font-size:.95rem; font-weight:500; cursor:pointer; }
 
   .cat-list { list-style:none; margin-top:10px; }
-  .cat-list li {
-    display:flex; justify-content:space-between; align-items:center;
-    padding:10px 12px; border-radius:12px; background:#f5fafb;
-    margin-bottom:8px; font-size:.95rem;
-  }
-  .cat-list li .cat-del {
-    background:transparent; border:none; color:#c05e5e; cursor:pointer;
-    font-size:.9rem; padding:4px 8px; border-radius:8px;
-  }
+  .cat-list li { display:flex; justify-content:space-between; align-items:center; padding:10px 12px; border-radius:12px; background:#f5fafb; margin-bottom:8px; font-size:.95rem; }
+  .cat-list li .cat-del { background:transparent; border:none; color:#c05e5e; cursor:pointer; font-size:.9rem; padding:4px 8px; border-radius:8px; }
   .cat-list li .cat-del:hover { background:rgba(192,94,94,.08); }
   .cat-add-row { display:flex; gap:8px; margin-top:14px; }
-  .cat-add-row input {
-    flex:1; padding:10px 14px; border-radius:12px; border:1px solid #d5e0e6;
-    font-size:.95rem; outline:none; background:#f9fcfd;
-  }
-  .cat-add-row button {
-    background:#2e5a5e; color:#fff; border:none; border-radius:12px;
-    padding:0 18px; font-size:.92rem; cursor:pointer;
-  }
+  .cat-add-row input { flex:1; padding:10px 14px; border-radius:12px; border:1px solid #d5e0e6; font-size:.95rem; outline:none; background:#f9fcfd; }
+  .cat-add-row button { background:#2e5a5e; color:#fff; border:none; border-radius:12px; padding:0 18px; font-size:.92rem; cursor:pointer; }
 
-  .toast {
-    position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
-    background:#1e2b3a; color:#fff; padding:10px 20px; border-radius:30px;
-    font-size:.9rem; opacity:0; transition:all .25s; pointer-events:none; z-index:200;
-  }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); background:#1e2b3a; color:#fff; padding:10px 20px; border-radius:30px; font-size:.9rem; opacity:0; transition:all .25s; pointer-events:none; z-index:200; }
   .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* 密码锁 */
+  .lock-screen {
+    position:fixed; inset:0; background:rgba(230,237,245,.96);
+    backdrop-filter:blur(12px); display:flex; align-items:center; justify-content:center;
+    z-index:999; padding:20px;
+  }
+  .lock-box {
+    background:#fff; border-radius:28px; padding:32px 26px; width:100%;
+    max-width:380px; text-align:center;
+    box-shadow:0 30px 60px rgba(0,20,30,.2), 0 2px 8px rgba(0,0,0,.04);
+    border:1px solid rgba(255,255,255,.8);
+  }
+  .lock-box .lock-icon { font-size:2.4rem; margin-bottom:8px; }
+  .lock-box h2 { font-size:1.3rem; margin-bottom:6px; color:#1e2b3a; }
+  .lock-box p { font-size:.85rem; color:#7a919e; margin-bottom:20px; }
+  .lock-box input {
+    width:100%; padding:13px 16px; border-radius:14px; border:1px solid #d5e0e6;
+    font-size:1rem; outline:none; background:#f9fcfd; text-align:center; letter-spacing:2px;
+  }
+  .lock-box input:focus { border-color:#7fb3b8; box-shadow:0 0 0 3px #b5d1d350; }
+  .lock-box button {
+    width:100%; margin-top:14px; background:#2e5a5e; color:#fff; border:none;
+    border-radius:14px; padding:12px; font-size:.98rem; font-weight:500;
+    cursor:pointer; box-shadow:0 8px 16px rgba(46,90,94,.25);
+  }
+  .lock-box button:active { transform:scale(.98); }
+  .lock-error { color:#c05e5e; font-size:.82rem; margin-top:10px; min-height:18px; }
 
   @media (max-width:480px) {
     h1 { font-size:1.3rem; }
@@ -184,7 +140,21 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+
+<!-- 密码锁 -->
+<div class="lock-screen" id="lockScreen">
+  <div class="lock-box">
+    <div class="lock-icon">🔒</div>
+    <h2>我的 SOP 库</h2>
+    <p>请输入访问密码</p>
+    <input type="password" id="lockInput" placeholder="密码" autocomplete="off">
+    <button id="unlockBtn">解锁</button>
+    <div class="lock-error" id="lockError"></div>
+  </div>
+</div>
+
+<!-- 主界面 -->
+<div class="wrap" id="mainWrap" style="display:none;">
   <header>
     <h1>📋 我的 SOP 库</h1>
     <div class="header-btns">
@@ -248,6 +218,10 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+// ========== 改这里：设置你的访问密码 ==========
+const ACCESS_PASSWORD = '123456';
+// ==============================================
+
 const SUPABASE_URL = 'https://krgvwazyqyrncueqwaoz.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_J9MKzv5nAqOP_URRV8MKxw_Rhq-lHcv';
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
@@ -255,6 +229,13 @@ const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 let allSops = [];
 let allCategories = [];
 let editingId = null;
+let unlocked = false;
+
+const lockScreen = document.getElementById('lockScreen');
+const lockInput = document.getElementById('lockInput');
+const unlockBtn = document.getElementById('unlockBtn');
+const lockError = document.getElementById('lockError');
+const mainWrap = document.getElementById('mainWrap');
 
 const listContainer = document.getElementById('listContainer');
 const sopModalBg = document.getElementById('sopModalBg');
@@ -270,6 +251,13 @@ const catListContainer = document.getElementById('catListContainer');
 const newCatInput = document.getElementById('newCatInput');
 const toastEl = document.getElementById('toast');
 
+// 记住本次会话已解锁（刷新不用重输）
+if (sessionStorage.getItem('sop_unlocked') === '1') {
+  unlocked = true;
+  lockScreen.style.display = 'none';
+  mainWrap.style.display = 'block';
+}
+
 function showToast(msg) {
   toastEl.textContent = msg;
   toastEl.classList.add('show');
@@ -283,17 +271,12 @@ function escapeHtml(str) {
   }[m]));
 }
 
-// 步骤只保留 text, image, note（兼容旧的 link 字段但忽略）
 function normalizeSteps(steps) {
   if (!Array.isArray(steps)) return [];
   return steps.map(st => {
     if (typeof st === 'string') return { text: st, image: '', note: '' };
     if (st && typeof st === 'object') {
-      return {
-        text: String(st.text || ''),
-        image: String(st.image || ''),
-        note: String(st.note || '')
-      };
+      return { text: String(st.text || ''), image: String(st.image || ''), note: String(st.note || '') };
     }
     return { text: '', image: '', note: '' };
   }).filter(st => st.text || st.image || st.note);
@@ -305,6 +288,24 @@ function safeLink(url) {
   if (/^https?:\/\//i.test(u)) return u;
   return 'https://' + u;
 }
+
+// ---------- 解锁 ----------
+function tryUnlock() {
+  const val = lockInput.value;
+  if (val === ACCESS_PASSWORD) {
+    unlocked = true;
+    sessionStorage.setItem('sop_unlocked', '1');
+    lockScreen.style.display = 'none';
+    mainWrap.style.display = 'block';
+    loadAll();
+  } else {
+    lockError.textContent = '密码不对，再试一次';
+    lockInput.value = '';
+    lockInput.focus();
+  }
+}
+unlockBtn.addEventListener('click', tryUnlock);
+lockInput.addEventListener('keydown', e => { if (e.key === 'Enter') tryUnlock(); });
 
 // ---------- 加载 ----------
 async function loadAll() {
@@ -555,9 +556,7 @@ function collectSteps() {
     const text = row.querySelector('.step-text-input').value.trim();
     const note = row.querySelector('.step-note-input').value.trim();
     const image = row.dataset.image || '';
-    if (text || note || image) {
-      steps.push({ text, note, image });
-    }
+    if (text || note || image) steps.push({ text, note, image });
   }
   return steps;
 }
@@ -582,10 +581,7 @@ function openAddModal() {
 }
 
 function openEditModal(id) {
-  if (allCategories.length === 0) {
-    showToast('请先在「分类管理」里添加至少一个分类');
-    return;
-  }
+  if (allCategories.length === 0) { showToast('请先在「分类管理」里添加至少一个分类'); return; }
   const sop = allSops.find(s => s.id === id);
   if (!sop) return;
   editingId = id;
@@ -593,8 +589,7 @@ function openEditModal(id) {
   titleInput.value = sop.title;
   sopLinkInput.value = sop.link || '';
   sopCategorySelect.value = allCategories.some(c => c.name === sop.category)
-    ? sop.category
-    : (allCategories[0]?.name || '');
+    ? sop.category : (allCategories[0]?.name || '');
   stepsContainer.innerHTML = '';
   if (sop.steps.length) sop.steps.forEach(st => stepsContainer.appendChild(createStepEditRow(st)));
   else stepsContainer.appendChild(createStepEditRow());
@@ -602,10 +597,7 @@ function openEditModal(id) {
   setTimeout(() => titleInput.focus(), 80);
 }
 
-function closeSopModal() {
-  sopModalBg.classList.remove('show');
-  editingId = null;
-}
+function closeSopModal() { sopModalBg.classList.remove('show'); editingId = null; }
 
 async function saveSop() {
   const title = titleInput.value.trim();
@@ -620,11 +612,8 @@ async function saveSop() {
   const payload = { title, steps, category, link, updated_at: new Date().toISOString() };
 
   let error;
-  if (editingId === null) {
-    ({ error } = await supabaseClient.from('sops').insert([payload]));
-  } else {
-    ({ error } = await supabaseClient.from('sops').update(payload).eq('id', editingId));
-  }
+  if (editingId === null) ({ error } = await supabaseClient.from('sops').insert([payload]));
+  else ({ error } = await supabaseClient.from('sops').update(payload).eq('id', editingId));
 
   if (error) { showToast('保存失败：' + error.message); return; }
 
@@ -663,12 +652,10 @@ catModalBg.addEventListener('click', e => { if (e.target === catModalBg) catModa
 
 searchInput.addEventListener('input', renderList);
 categoryFilter.addEventListener('change', renderList);
+titleInput.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); sopLinkInput.focus(); } });
 
-titleInput.addEventListener('keydown', e => {
-  if (e.key === 'Enter') { e.preventDefault(); sopLinkInput.focus(); }
-});
-
-loadAll();
+// 只有解锁后才加载数据
+if (unlocked) loadAll();
 </script>
 </body>
 </html>
